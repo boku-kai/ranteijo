@@ -1,0 +1,467 @@
+{
+ "id": "w014",
+ "repo": "ranteijo",
+ "repository": "https://github.com/boku-kai/ranteijo",
+ "title": "蘭亭叙",
+ "writer": "王羲之",
+ "script": "行書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%22Lan-ting_Xu%22_Preface_to_the_Poems_Composed_at_the_Orchid_Pavilion,_copy_by_an_artist_in_the_Tang_dynasty_-_Google_Art_Project.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%22Lan-ting_Xu%22_Preface_to_the_Poems_Composed_at_the_Orchid_Pavilion%2C_copy_by_an_artist_in_the_Tang_dynasty_-_Google_Art_Project.jpg",
+   "width": 4673,
+   "height": 1560,
+   "license": "Public domain",
+   "artist": "Unknown",
+   "credit": "ywEprX4yT7LKJQ at Google Cultural Institute, zoom level maximum",
+   "description": "",
+   "date": "0618/0906"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Chinesetextbookfirst.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Chinesetextbookfirst.jpg",
+   "width": 850,
+   "height": 286,
+   "license": "Public domain",
+   "artist": "leeboui",
+   "credit": "internet",
+   "description": "chinese liteauer",
+   "date": "before 1920date QS:P,+1920-00-00T00:00:00Z/7,P1326,+1920-00-"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanting_-Liu_Gongquan.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/89/Lanting_-Liu_Gongquan.jpg",
+   "width": 11469,
+   "height": 340,
+   "license": "Public domain",
+   "artist": "Liu Gongquan",
+   "credit": "http://www.9610.com/lgq/04.htm",
+   "description": "Recueil de poèmes du pavillon des Orchidées, calligraphie de Liu Gongquan. Dynastie Tang 26,5 cm x 365,3 cm, musée du Palais, Pékin (Voir : [1])",
+   "date": "9th centurydate QS:P,+850-00-00T00:00:00Z/7"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanting_rubbing1.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Lanting_rubbing1.jpg",
+   "width": 428,
+   "height": 912,
+   "license": "Public domain",
+   "artist": "",
+   "credit": "",
+   "description": "",
+   "date": ""
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanting_xu_-_Chu_Suiliang.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/19/Lanting_xu_-_Chu_Suiliang.jpg",
+   "width": 920,
+   "height": 230,
+   "license": "Public domain",
+   "artist": "Chu Suiliang",
+   "credit": "http://www.dpm.org.cn/www_oldweb/old_shtml/site/cn/dianzi/cn/@/1114.html",
+   "description": "Préface du pavillon des Orchidées. Copie de Chu Suiliang (596-658) Ecriture courante. Encre sur papier, rouleau horizontal, 24 x 88,5 cm Pékin, musée du Palais",
+   "date": "7th centurydate QS:P,+650-00-00T00:00:00Z/7"
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Preface_to_the_Lanting_Gathering,_by_Kameda_Bosai,_1_of_2,_Japan,_Edo_period,_dated_1824_AD,_ink_on_paper_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC09394.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Preface_to_the_Lanting_Gathering%2C_by_Kameda_Bosai%2C_1_of_2%2C_Japan%2C_Edo_period%2C_dated_1824_AD%2C_ink_on_paper_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC09394.jpg",
+   "width": 4392,
+   "height": 2786,
+   "license": "Public domain",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Exhibit in the Tokyo National Museum - Tokyo, Japan.",
+   "date": "2017-08-02 02:05:33"
+  },
+  {
+   "file": "images/07.jpg",
+   "thumb": "thumbs/07.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Preface_to_the_Lanting_Gathering,_by_Kameda_Bosai,_2_of_2,_Japan,_Edo_period,_dated_1824_AD,_ink_on_paper_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC09397.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Preface_to_the_Lanting_Gathering%2C_by_Kameda_Bosai%2C_2_of_2%2C_Japan%2C_Edo_period%2C_dated_1824_AD%2C_ink_on_paper_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC09397.jpg",
+   "width": 5472,
+   "height": 3648,
+   "license": "Public domain",
+   "artist": "Daderot",
+   "credit": "Own work",
+   "description": "Exhibit in the Tokyo National Museum - Tokyo, Japan.",
+   "date": "2017-08-02 02:05:50"
+  },
+  {
+   "file": "images/08.jpg",
+   "thumb": "thumbs/08.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Yellow-silk_Version_of_the_Orchid_Pavilion_Preface_-_Chu_Suiliang.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Yellow-silk_Version_of_the_Orchid_Pavilion_Preface_-_Chu_Suiliang.jpg",
+   "width": 8732,
+   "height": 400,
+   "license": "Public domain",
+   "artist": "Chu Suiliang",
+   "credit": "http://theme.npm.edu.tw/exh102/calligraphy10210/en/en01.html",
+   "description": "Yellow-silk Version of the Orchid Pavilion Preface Chu Suiliang (596-658), Tang dynasty Handscroll, ink on silk, 24.3 x 70.2 cm Colophon at the end by Mi Fu (1051-1107)",
+   "date": "Tang dynasty"
+  },
+  {
+   "file": "images/09.jpg",
+   "thumb": "thumbs/09.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%B7%E9%A6%96%E5%A4%A9%E6%9B%86%E4%B9%8B%E5%AF%B6%E5%8D%B0.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/%E5%8D%B7%E9%A6%96%E5%A4%A9%E6%9B%86%E4%B9%8B%E5%AF%B6%E5%8D%B0.jpg",
+   "width": 1212,
+   "height": 1524,
+   "license": "Public domain",
+   "artist": "虞世南",
+   "credit": "http://ishare.iask.sina.com.cn/f/13713750.html",
+   "description": "天曆本卷首天曆之寶印",
+   "date": "2013-01-25"
+  },
+  {
+   "file": "images/10.jpg",
+   "thumb": "thumbs/10.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E_%E7%A5%9D%E5%85%81%E6%98%8E_%E5%85%B0%E4%BA%AD%E5%BA%8F.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/%E6%98%8E_%E7%A5%9D%E5%85%81%E6%98%8E_%E5%85%B0%E4%BA%AD%E5%BA%8F.jpg",
+   "width": 9142,
+   "height": 4411,
+   "license": "Public domain",
+   "artist": "Zhu Yunming",
+   "credit": "http://www.lnmuseum.com.cn/index/index/ndetail/id/1453.html",
+   "description": "​明祝允明《兰亭序》。",
+   "date": "15th centurydate QS:P,+1450-00-00T00:00:00Z/7"
+  },
+  {
+   "file": "images/11.jpg",
+   "thumb": "thumbs/11.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E7%A5%9D%E5%85%81%E6%98%8E%E4%B9%A6%E5%85%B0%E4%BA%AD%E5%BA%8F%E6%96%87%E5%BE%B5%E6%98%8E%E8%A1%A5%E5%9B%BE%E5%85%A8%E5%8D%B7.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E6%98%8E%E7%A5%9D%E5%85%81%E6%98%8E%E4%B9%A6%E5%85%B0%E4%BA%AD%E5%BA%8F%E6%96%87%E5%BE%B5%E6%98%8E%E8%A1%A5%E5%9B%BE%E5%85%A8%E5%8D%B7.jpg",
+   "width": 65106,
+   "height": 3189,
+   "license": "Public domain",
+   "artist": "祝枝山、文徵明、王澍",
+   "credit": "http://g2.ltfc.net/view/SUHA/608a61a1aa7c385c8d943214",
+   "description": "​明祝允明书《兰亭序》。文徵明补图。清王澍跋。http://www.lnmuseum.com.cn/index/index/ndetail/id/1453.html",
+   "date": "15th centurydate QS:P,+1450-00-00T00:00:00Z/7"
+  },
+  {
+   "file": "images/12.jpg",
+   "thumb": "thumbs/12.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%9A%E6%AD%A6%E8%98%AD%E4%BA%AD%E7%9C%9F%E6%9C%AC_%E5%8D%B7.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%E5%AE%9A%E6%AD%A6%E8%98%AD%E4%BA%AD%E7%9C%9F%E6%9C%AC_%E5%8D%B7.jpg",
+   "width": 1416,
+   "height": 1060,
+   "rect": [
+    0,
+    14,
+    1416,
+    922
+   ],
+   "license": "CC0",
+   "artist": "國立故宮博物院",
+   "credit": "https://digitalarchive.npm.gov.tw/Collection/Detail/14853?dep=P",
+   "description": "​唐太宗得〈蘭亭序〉墨蹟後，敕供名家搨摹，時以歐陽詢（五五七－六四一）所摹著者為最佳，遂刻石置於宮中。宋熙寧間（一０六八－一０七七）定武太守薛珦所搨之本，名〈定武蘭亭〉，據帖後袁桷跋，認為此帖為刻石入宣和內府後，搨賜王黻。曾經宋元名家收藏或題跋，一向是〈蘭亭序〉的名蹟。本帖字體端凝，和歐書〈化度寺碑〉接近。以薄紙搨，筆劃肥瘦適度，渾古而意態從容。",
+   "date": "2026-07-08"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1117558",
+   "title": "精拓張金界奴本蘭亭叙",
+   "year": 1939,
+   "source": "https://dl.ndl.go.jp/pid/1117558",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1117558/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1117558/images/002-1.jpg",
+     "thumb": "ndl/1117558/thumbs/002-1.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000002",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      1148,
+      453,
+      676,
+      1944
+     ]
+    },
+    {
+     "file": "ndl/1117558/images/002-2.jpg",
+     "thumb": "ndl/1117558/thumbs/002-2.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000002",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      391,
+      457,
+      633,
+      1942
+     ]
+    },
+    {
+     "file": "ndl/1117558/images/003-1.jpg",
+     "thumb": "ndl/1117558/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000003",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      1143,
+      453,
+      625,
+      1940
+     ]
+    },
+    {
+     "file": "ndl/1117558/images/003-2.jpg",
+     "thumb": "ndl/1117558/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000003",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      387,
+      455,
+      638,
+      1942
+     ]
+    },
+    {
+     "file": "ndl/1117558/images/004-1.jpg",
+     "thumb": "ndl/1117558/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000004",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      1126,
+      459,
+      718,
+      1940
+     ]
+    },
+    {
+     "file": "ndl/1117558/images/004-2.jpg",
+     "thumb": "ndl/1117558/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000004",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      355,
+      448,
+      652,
+      1942
+     ]
+    },
+    {
+     "file": "ndl/1117558/images/005-1.jpg",
+     "thumb": "ndl/1117558/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000005",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      1141,
+      453,
+      742,
+      1940
+     ]
+    },
+    {
+     "file": "ndl/1117558/images/005-2.jpg",
+     "thumb": "ndl/1117558/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000005",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      308,
+      453,
+      714,
+      1942
+     ]
+    },
+    {
+     "file": "ndl/1117558/images/006.jpg",
+     "thumb": "ndl/1117558/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1117558/R0000006",
+     "width": 2125,
+     "height": 2766,
+     "rect": [
+      1396,
+      442,
+      459,
+      1944
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1102030",
+   "title": "蘭亭叙・興福寺断碑・般若心経",
+   "year": 1941,
+   "source": "https://dl.ndl.go.jp/pid/1102030",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1102030/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1102030/images/002.jpg",
+     "thumb": "ndl/1102030/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102030/R0000002",
+     "width": 2499,
+     "height": 2748,
+     "rect": [
+      325,
+      322,
+      852,
+      2234
+     ]
+    },
+    {
+     "file": "ndl/1102030/images/004-1.jpg",
+     "thumb": "ndl/1102030/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102030/R0000004",
+     "width": 2499,
+     "height": 2748,
+     "rect": [
+      1374,
+      320,
+      815,
+      2232
+     ]
+    },
+    {
+     "file": "ndl/1102030/images/004-2.jpg",
+     "thumb": "ndl/1102030/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102030/R0000004",
+     "width": 2499,
+     "height": 2748,
+     "rect": [
+      352,
+      290,
+      827,
+      2229
+     ]
+    },
+    {
+     "file": "ndl/1102030/images/005-1.jpg",
+     "thumb": "ndl/1102030/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102030/R0000005",
+     "width": 2499,
+     "height": 2748,
+     "rect": [
+      1377,
+      287,
+      832,
+      2232
+     ]
+    },
+    {
+     "file": "ndl/1102030/images/005-2.jpg",
+     "thumb": "ndl/1102030/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102030/R0000005",
+     "width": 2499,
+     "height": 2748,
+     "rect": [
+      355,
+      295,
+      820,
+      2224
+     ]
+    },
+    {
+     "file": "ndl/1102030/images/006-1.jpg",
+     "thumb": "ndl/1102030/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102030/R0000006",
+     "width": 2499,
+     "height": 2748,
+     "rect": [
+      1357,
+      265,
+      820,
+      2239
+     ]
+    },
+    {
+     "file": "ndl/1102030/images/006-2.jpg",
+     "thumb": "ndl/1102030/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102030/R0000006",
+     "width": 2499,
+     "height": 2748,
+     "rect": [
+      335,
+      280,
+      847,
+      2239
+     ]
+    },
+    {
+     "file": "ndl/1102030/images/007.jpg",
+     "thumb": "ndl/1102030/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1102030/R0000007",
+     "width": 2499,
+     "height": 2748,
+     "rect": [
+      1349,
+      277,
+      835,
+      2229
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 601,
+  "books": [
+   {
+    "book": "王羲之集帖 蘭亭序 (1893 年の複製)",
+    "year": "1893",
+    "source": "https://dl.ndl.go.jp/pid/902414",
+    "holder": "国立国会図書館",
+    "count": 295,
+    "scripts": {
+     "行書": 295
+    }
+   },
+   {
+    "book": "張金界奴本 蘭亭序 (1939 年の複製)",
+    "year": "1939",
+    "source": "https://dl.ndl.go.jp/pid/1117558",
+    "holder": "国立国会図書館",
+    "count": 306,
+    "scripts": {
+     "行書": 306
+    }
+   }
+  ]
+ }
+}

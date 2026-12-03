@@ -1,0 +1,31 @@
+{
+ "id": "w014",
+ "title": "蘭亭叙",
+ "yomi": "らんていじょ",
+ "aliases": [
+  "蘭亭序",
+  "蘭亭集序",
+  "蘭亭記",
+  "臨河序",
+  "禊帖"
+ ],
+ "writer": "王羲之",
+ "writerYomi": "おうぎし",
+ "script": "行書",
+ "era": "東晋",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "定武蘭亭真本",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:定武蘭亭真本",
+   "images": "17 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
